@@ -1,0 +1,145 @@
+[
+  {
+    "slNo": 1,
+    "office": "Hostel",
+    "contactPerson": "Mr Sachin Poojary",
+    "email": "hostels.maheblr@manipal.edu",
+    "phone": "+91 8904178490"
+  },
+  {
+    "slNo": 1,
+    "office": "Hostel Related information",
+    "phone": "8024494199"
+  },
+  {
+    "slNo": 2,
+    "office": "Admission",
+    "email": "admissions.maheblr@manipal.edu",
+    "phone": "7411747070"
+  },
+  {
+    "slNo": 3,
+    "office": "Parents Helpline Number (24/7)",
+    "phone": "9900034777"
+  },
+  {
+    "slNo": 3,
+    "office": "School Dean Office - School of Computer Engineering",
+    "email": "officesoce.mitblr@manipal.edu",
+    "phone": "080-24497058"
+  },
+  {
+    "slNo": 3,
+    "office": "School Dean Office - School of Electrical Engineering",
+    "email": "ece.mitblr@manipal.edu",
+    "phone": "080-24497134"
+  },
+  {
+    "slNo": 3,
+    "office": "School Dean Office - School of Basic Sciences, Humanities and Management",
+    "email": "officesobshm.mitblr@manipal.edu",
+    "phone": "080-24494175"
+  },
+  {
+    "slNo": 4,
+    "office": "Academic Office",
+    "contactPerson": "Dr T Gopalakrishnan (Associate Director - Academics)",
+    "email": "academics.mitblr@manipal.edu",
+    "phone": "080-24497189"
+  },
+  {
+    "slNo": 5,
+    "office": "Academic Office - General Queries/Bonafide/NOC/Certificate/Transcripts",
+    "email": "academics.mitblr@manipal.edu",
+    "phone": "080-24497121"
+  },
+  {
+    "slNo": 6,
+    "office": "SLCM",
+    "email": "slcm.mitblr@manipal.edu",
+    "phone": "080-2444113"
+  },
+  {
+    "slNo": 7,
+    "office": "Examination Section",
+    "contactPerson": "Dr Shrirang Ambaji Kulkarni (Associate Director - Academics)",
+    "email": "exams.mitblr@manipal.edu",
+    "phone": "080-24497268"
+  },
+  {
+    "slNo": 8,
+    "office": "Email/IT Support",
+    "email": "itsupport.blr@manipal.edu"
+  },
+  {
+    "slNo": 9,
+    "office": "Transport Office",
+    "contactPerson": "Mr Srinivas & Mr. Prashanth",
+    "email": "transport.maheblr@manipal.edu",
+    "phone": "080-24497047"
+  },
+  {
+    "slNo": 10,
+    "office": "Student Finance",
+    "contactPerson": "Mr Mohammed Muzammil & Mr Narayana Raju",
+    "email": "sfin.maheblr@manipal.edu",
+    "phone": "080-24497209 / 080-24497165"
+  },
+  {
+    "slNo": 11,
+    "office": "Medical facility",
+    "contactPerson": "On Duty Medical Officer",
+    "email": "mahe.bengaluru@manipalhospitals.com",
+    "phone": "6364685635"
+  },
+  {
+    "slNo": 12,
+    "office": "Student Welfare",
+    "contactPerson": "Dr Sumana Vishnu",
+    "phone": "080-24497053"
+  },
+  {
+    "slNo": 13,
+    "office": "Office of International Relations",
+    "contactPerson": "Dr Himakshi Mishra",
+    "email": "intl.mitblr@manipal.edu"
+  },
+  {
+    "slNo": 14,
+    "office": "Students Counselling - Office of Student Affairs",
+    "contactPerson": "Dr Devisha Sasidevan",
+    "email": "dsa.maheblr@manipal.edu",
+    "phone": "080-24497187"
+  },
+  {
+    "slNo": 15,
+    "office": "Placement and Internships",
+    "contactPerson": "Ms Swetha S",
+    "email": "placement.mitblr@manipal.edu"
+  },
+  {
+    "slNo": 16,
+    "office": "Student Research (UG/PG)",
+    "contactPerson": "Dr Hareesh K",
+    "email": "research.mitblr@manipal.edu",
+    "phone": "080-24497292"
+  },
+  {
+    "slNo": 17,
+    "office": "Major Student Projects",
+    "contactPerson": "Dr Manasa K",
+    "email": "development.mitblr@manipal.edu",
+    "phone": "080-24497088"
+  },
+  {
+    "slNo": 18,
+    "office": "Sports",
+    "contactPerson": "Dr Arun Kumar T Yadav",
+    "email": "arunkumar.yadav@manipal.edu"
+  },
+  {
+    "slNo": 19,
+    "office": "Help Desk AB4 Block Reception",
+    "phone": "080-24494141"
+  }
+]

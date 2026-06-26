@@ -1,0 +1,172 @@
+{
+  "sections": [],
+  "gradeScale": [
+    {
+      "grade": "A+",
+      "gradePoints": 10
+    },
+    {
+      "grade": "A",
+      "gradePoints": 9
+    },
+    {
+      "grade": "B",
+      "gradePoints": 8
+    },
+    {
+      "grade": "C",
+      "gradePoints": 7
+    },
+    {
+      "grade": "D",
+      "gradePoints": 6
+    },
+    {
+      "grade": "E",
+      "gradePoints": 5
+    },
+    {
+      "grade": "AP",
+      "gradePoints": 0,
+      "description": "Audit Pass"
+    },
+    {
+      "grade": "S",
+      "gradePoints": 0,
+      "description": "Satisfactory"
+    },
+    {
+      "grade": "F/I/DT/NS",
+      "gradePoints": 0,
+      "description": "Failure/Incomplete/Attendance shortage/Not Satisfactory"
+    }
+  ],
+  "schoolCodes": [
+    {
+      "code": "CCS",
+      "name": "Civil and Chemical Engineering School"
+    },
+    {
+      "code": "CES",
+      "name": "Computer Engineering School"
+    },
+    {
+      "code": "EES",
+      "name": "Electrical Engineering School"
+    },
+    {
+      "code": "MES",
+      "name": "Mechanical Engineering School"
+    },
+    {
+      "code": "SMS",
+      "name": "Science, Humanities and Management School"
+    },
+    {
+      "code": "IOE",
+      "name": "Institute Open Elective"
+    }
+  ],
+  "programs": {
+    "btech": [
+      "B.Tech in Computer Science & Engineering",
+      "B.Tech in Computer Science and Financial Technology",
+      "B.Tech in Electronics & Communication Engineering",
+      "B.Tech in Electronics Engineering",
+      "B.Tech in Mathematics and Computing",
+      "B.Tech in Robotics and Artificial Intelligence"
+    ],
+    "dualDegree": [
+      "B.Tech Computer Science & Engineering (Dual Degree) with the University of Auckland",
+      "B.Tech & MBA (Dual Degree) with TAPMI, BLR - MAHE"
+    ]
+  },
+  "specializations": {
+    "computerScience": {
+      "optInSemester": 3,
+      "allotmentBasis": "CGPA at end of 2nd year",
+      "options": [
+        "Artificial Intelligence and Machine Learning",
+        "Computer Networks and IoT",
+        "Data Science",
+        "Software Engineering",
+        "Gamification & Digital Twinning",
+        "Robotics & Artificial Intelligence",
+        "Cyber Security",
+        "VLSI Design and Technology",
+        "Quantum Computing"
+      ]
+    },
+    "electronicsEngineering": {
+      "optInSemester": 2,
+      "allotmentBasis": "CGPA at end of 1st year",
+      "options": [
+        "VLSI Design and Technology",
+        "Instrumentation Engineering"
+      ]
+    }
+  },
+  "degreeRequirements": {
+    "totalCredits": 160,
+    "cgpaComputationCredits": 148,
+    "minCgpaForGraduation": 5.0,
+    "maxCgpa": 10.0,
+    "excludedFromCgpa": [
+      "Universal Human Values and Professional Ethics",
+      "Human Rights and Constitution",
+      "Open electives",
+      "Industrial training"
+    ],
+    "cgpaToMarksFormula": "CGPA * 10.00"
+  },
+  "promotionCredits": [
+    {
+      "semester": 5,
+      "minCredits": 68,
+      "afterSemester": 4
+    },
+    {
+      "semester": 7,
+      "minCredits": 110,
+      "afterSemester": 6
+    }
+  ],
+  "attendance": {
+    "minimumPercent": 75
+  },
+  "assessment": {
+    "theory": {
+      "inSemester": 50,
+      "endSemester": 50
+    },
+    "laboratory": {
+      "inSemester": 60,
+      "endSemester": 40
+    },
+    "endSemesterMinimumPercent": 35
+  },
+  "honours": {
+    "optInCgpa": 8.0,
+    "maintainCgpa": 8.5,
+    "totalCredits": 180,
+    "additionalCredits": 20
+  },
+  "minorSpecialization": {
+    "creditsRequired": 20,
+    "mentionedOnTranscript": true
+  },
+  "branchChange": {
+    "allowedFromSemester": 3,
+    "basis": "CGPA after 2nd semester",
+    "requiresPassAllFirstYear": true,
+    "mutualChangeAllowed": false
+  },
+  "rawTextPages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}

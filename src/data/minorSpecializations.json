@@ -1,0 +1,171 @@
+{
+  "requirements": {
+    "credits": 20,
+    "mentionedOnTranscript": true,
+    "miniProjectCode": "4199",
+    "miniProjectCredits": 8
+  },
+  "schoolLevel": [
+    {
+      "school": "School of Electrical Engineering",
+      "minors": [
+        {
+          "name": "Control Systems",
+          "courses": [
+            "EEI 4301: Nonlinear control theory",
+            "EEI 4302: Digital Control Systems",
+            "EEI 4303: System Identification",
+            "EEI 4304: Robust Control"
+          ]
+        }
+      ]
+    },
+    {
+      "school": "School of Basic Sciences, Humanities and Management",
+      "minors": [
+        {
+          "name": "Optimization and Decision Sciences",
+          "courses": [
+            "SMM 4301: Linear Optimization"
+          ]
+        }
+      ]
+    }
+  ],
+  "cseSpecializations": [
+    {
+      "name": "Artificial Intelligence and Machine Learning",
+      "courses": [
+        "CEO 3101",
+        "CEO 3102",
+        "CEO 3103",
+        "CEO 3201",
+        "CEO 3202"
+      ]
+    },
+    {
+      "name": "Networks and IoT",
+      "courses": [
+        "CEO 3104",
+        "CEO 3105",
+        "CEO 3106",
+        "CEO 3204",
+        "CEO 3205"
+      ]
+    },
+    {
+      "name": "Data Science",
+      "courses": [
+        "CEO 3108",
+        "CEO 3109",
+        "CEO 3110",
+        "CEO 3207",
+        "CEO 3208"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "courses": [
+        "CEO 3112",
+        "CEO 3113",
+        "CEO 3114",
+        "CEO 3209",
+        "CEO 3210"
+      ]
+    },
+    {
+      "name": "Cyber Security",
+      "courses": [
+        "CEO 3116",
+        "CEO 3117",
+        "CEO 3118",
+        "CEO 3212",
+        "CEO 3213"
+      ]
+    },
+    {
+      "name": "Quantum Computing",
+      "courses": [
+        "CEO 3120",
+        "CEO 3121",
+        "CEO 3122",
+        "CEO 3215",
+        "CEO 3216"
+      ]
+    },
+    {
+      "name": "Gamification and Digital Twinning",
+      "courses": [
+        "CEO 3124",
+        "CEO 3125",
+        "CEO 3126",
+        "CEO 3218",
+        "CEO 3219"
+      ]
+    },
+    {
+      "name": "Robotics and Artificial Intelligence",
+      "courses": [
+        "CEO 3128",
+        "CEO 3129",
+        "CEO 3130",
+        "CEO 3220",
+        "CEO 3221"
+      ]
+    },
+    {
+      "name": "VLSI Design and Technology",
+      "courses": [
+        "CEO 3222",
+        "CEO 3223",
+        "CEO 3224",
+        "CEO 3225",
+        "CEO 3226"
+      ]
+    }
+  ],
+  "programElectives": {
+    "cse": [
+      "CEP 4401",
+      "CEP 4402",
+      "CEP 4403",
+      "CEP 4404",
+      "CEP 4405",
+      "CEP 4406",
+      "CEP 4407",
+      "CEP 4408",
+      "CEP 4409",
+      "CEP 4410",
+      "CEP 4411",
+      "CEP 4412",
+      "CEP 4413",
+      "CEP 4414",
+      "CEP 4415",
+      "CEP 4416",
+      "CEP 4417",
+      "CEP 4418",
+      "CEP 4419",
+      "CEP 4420",
+      "CEP 4421",
+      "CEP 4422",
+      "CEP 4423",
+      "CEP 4424"
+    ],
+    "ee": [
+      "EEP 4411",
+      "EEP 4412",
+      "EEP 4414",
+      "EIP 4401",
+      "EIP 4402",
+      "EIP 4403",
+      "EIP 4404",
+      "EIP 4405",
+      "EIP 4406",
+      "EYP 4402",
+      "EYP 4403",
+      "EYP 4404",
+      "EYP 4405",
+      "EYP 4406"
+    ]
+  }
+}

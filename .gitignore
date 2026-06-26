@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.next/
+.DS_Store
+*.pyc
+__pycache__/
+
+# Duplicate of public/handbook/ — keep only public/handbook for deploy
+hand book images/
+
+# Reference HTML saves (not part of the app)
+E1xamples of Flipbooks Made With Flipsnack. Try for free - Flipsnack.html
+E1xamples of Flipbooks Made With Flipsnack. Try for free - Flipsnack_files/
+Examples of Flipbooks Made With Flipsnack. Try for free - Flipsnack.html
+Examples of Flipbooks Made With Flipsnack. Try for free - Flipsnack_files/
+examples.html

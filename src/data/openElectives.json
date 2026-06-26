@@ -1,0 +1,195 @@
+[
+  {
+    "name": "Autonomous Mobility Systems",
+    "code": "COE_3201",
+    "offeredTo": [
+      "School of Computer Engineering"
+    ]
+  },
+  {
+    "name": "Agile Software Development for Engineers",
+    "code": "IT_4308",
+    "offeredTo": [
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Psychology, and Strategy",
+    "code": "HUM_3266",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Spanish language",
+    "code": "HUM_3265",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Scientic Fitness and Wellness",
+    "code": "HUM_3264",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Remote Sensing & Geographical Information System",
+    "code": "CIV_3201",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Leadership and Team Dynamics through Sports",
+    "code": "HUM_3263",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Japanese Language",
+    "code": "HUM_3262",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "German language",
+    "code": "HUM_3261",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Social Networks and Analysis",
+    "code": "CSE_4074",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "National Cadet Corps",
+    "code": "NCC0001",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Design Thinking: Invisible Systems, Intentional Worlds",
+    "code": "SMAE2305.1",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "National Service scheme",
+    "code": "IPE_4304",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Social Networks",
+    "code": "CSE_4204",
+    "offeredTo": [
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Nanotechnology and Applications",
+    "code": "PHY_4345",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Development & Digital Twins",
+    "code": "IT_4325",
+    "offeredTo": [
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Introduction to Communication Systems",
+    "code": "ECE_4313",
+    "offeredTo": [
+      "School of Computer Engineering"
+    ]
+  },
+  {
+    "name": "Industrial Nanotechnology",
+    "code": "PHY_4344",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Technology in Public Policy",
+    "code": "BPA_1208",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Introduction to Creative Writing",
+    "code": "HUM_4343",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Design Thinking",
+    "code": "HUM_4342",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Autonomous Mobility-2",
+    "code": "COE_3202",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Algorithmic Graph Theory",
+    "code": "MAT_4341",
+    "offeredTo": [
+      "School of Computer Engineering",
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Social Networks and Analysis",
+    "code": "CSE_4074",
+    "offeredTo": [
+      "School of Electrical Engineering"
+    ]
+  },
+  {
+    "name": "Pattern recognition",
+    "code": "IT_4403",
+    "offeredTo": [
+      "School of Electrical Engineering"
+    ]
+  }
+]

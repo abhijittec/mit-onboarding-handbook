@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-dm-sans: 'DM Sans', system-ui, sans-serif;
+  --font-playfair: 'Playfair Display', Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-flip-navy antialiased;
+  }
+}
+
+@layer components {
+  /* FlipHTML5-style CTA */
+  .btn-flip {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-flip-blue px-8 py-3.5 text-base font-semibold text-white shadow-md transition-all hover:bg-reader-accent active:scale-[0.98];
+  }
+  .btn-flip-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-brand-mist bg-white px-8 py-3.5 font-semibold text-flip-navy transition-all hover:border-flip-blue hover:text-flip-blue;
+  }
+  .btn-orange {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-orange px-8 py-3.5 font-semibold text-white shadow-md transition-all hover:bg-brand-orange-light hover:shadow-lg;
+  }
+
+  /* Heyzine-style reader desk */
+  .reader-desk {
+    background: linear-gradient(180deg, #525252 0%, #404040 45%, #363636 100%);
+  }
+  .reader-desk::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  /* Heyzine floating toolbar pill */
+  .toolbar-pill {
+    @apply flex items-center gap-1 rounded-full bg-reader-toolbar px-2 py-1.5 shadow-toolbar;
+  }
+  .toolbar-btn {
+    @apply flex h-9 w-9 items-center justify-center rounded-full text-flip-navy/70 transition hover:bg-reader-toolbar-hover hover:text-flip-navy;
+  }
+  .toolbar-btn-active {
+    @apply bg-brand-orange/10 text-brand-orange;
+  }
+
+  /* FlipHTML5 template card */
+  .flip-card {
+    @apply overflow-hidden rounded-xl border border-brand-mist bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-flip-blue/30 hover:shadow-card-hover;
+  }
+
+  /* Book page stack effect */
+  .book-spread {
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.06),
+      0 8px 32px rgba(0, 0, 0, 0.4),
+      inset -4px 0 12px rgba(0, 0, 0, 0.12);
+  }
+  .book-page-left {
+    box-shadow: inset -6px 0 12px rgba(0, 0, 0, 0.08);
+  }
+  .book-page-right {
+    box-shadow: inset 4px 0 12px rgba(0, 0, 0, 0.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "title": "MIT Bengaluru UG Academic Handbook",
+    "program": "B.Tech.",
+    "academicYear": "2026-27",
+    "institution": {
+      "name": "Manipal Institute of Technology Bengaluru",
+      "parent": "Manipal Academy of Higher Education (MAHE)",
+      "website": "https://www.manipal.edu/mitblr",
+      "vision": "Excellence in Technical Education through Research, Innovation and Teamwork"
+    },
+    "publishedDate": "2026-06-23",
+    "totalPages": 155
+  },
+  "stats": {
+    "totalCourses": 254,
+    "schools": 3,
+    "curriculumTracks": 8,
+    "minorTracks": 11
+  },
+  "programs": {
+    "btech": [
+      "B.Tech in Computer Science & Engineering",
+      "B.Tech in Computer Science and Financial Technology",
+      "B.Tech in Electronics & Communication Engineering",
+      "B.Tech in Electronics Engineering",
+      "B.Tech in Mathematics and Computing",
+      "B.Tech in Robotics and Artificial Intelligence"
+    ],
+    "dualDegree": [
+      "B.Tech Computer Science & Engineering (Dual Degree) with the University of Auckland",
+      "B.Tech & MBA (Dual Degree) with TAPMI, BLR - MAHE"
+    ]
+  },
+  "degreeRequirements": {
+    "totalCredits": 160,
+    "minCgpaForGraduation": 5.0
+  },
+  "attendance": {
+    "minimumPercent": 75
+  },
+  "specializations": {
+    "computerScience": 9,
+    "electronicsEngineering": 2
+  },
+  "digitalLearning": {
+    "platforms": [
+      {
+        "name": "LMS (Brightspace)",
+        "shortName": "LMS Brightspace"
+      },
+      {
+        "name": "Lecture Capture Solution – Impartus",
+        "shortName": "Impartus"
+      },
+      {
+        "name": "Paperless Digital EPAD Exams",
+        "shortName": "EPAD"
+      },
+      {
+        "name": "SLCM (Student Life Cycle Management)",
+        "shortName": "SLCM"
+      }
+    ]
+  },
+  "counts": {
+    "openElectives": 25,
+    "keyContacts": 23
+  }
+}

@@ -1,0 +1,1454 @@
+[
+  {
+    "program": "First Year B.Tech (Core Branches) - Physics Cycle",
+    "semesters": {
+      "2": {
+        "label": "Second Semester",
+        "courses": [
+          {
+            "code": "SMS1101",
+            "name": "Engineering Mathematics - I",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMS1201",
+            "name": "Engineering Mathematics - II",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMS1001",
+            "name": "Engineering Physics",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS1003",
+            "name": "Engineering Chemistry",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CCS1001",
+            "name": "Mechanics of Solids",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CCS1004",
+            "name": "Biology for Engineers",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EES1003",
+            "name": "Basic Electronics",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EES1001",
+            "name": "Basic Electrical Technology",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS1005",
+            "name": "Communication Skills in English",
+            "lecture": 1,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 2
+          },
+          {
+            "code": "CCS1003",
+            "name": "Environmental Studies",
+            "lecture": 1,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 2
+          },
+          {
+            "code": "SMS1006",
+            "name": "Universal Human Values and Professional Ethics",
+            "lecture": 1,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 1
+          },
+          {
+            "code": "SMS1007",
+            "name": "Human Rights and Constitution",
+            "lecture": 1,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 1
+          },
+          {
+            "code": "SMS1011",
+            "name": "Engineering Physics Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "SMS1013",
+            "name": "Engineering Chemistry Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "MES1011",
+            "name": "Workshop Practice",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES1011",
+            "name": "Problem Solving using Computers Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "MES1111",
+            "name": "Engineering Graphics -1",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "MES1211",
+            "name": "Engineering Graphics - II",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      }
+    },
+    "branchGroup": "Physics Cycle"
+  },
+  {
+    "program": "B.Tech Computer Science & Engineering",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2101",
+            "name": "Discrete Mathematical Structures",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS2201",
+            "name": "Probability and Optimization",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CES2101",
+            "name": "Data Structures",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CES2201",
+            "name": "Database Systems",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CES2102",
+            "name": "Data Communication and Computer Networks",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CES2202",
+            "name": "Design and Analysis of Algorithms",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CES2103",
+            "name": "Data Analytics",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CES2203",
+            "name": "Introduction to Artificial Intelligence",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CES2111",
+            "name": "Data Structures Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES2211",
+            "name": "Operating Systems Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES2112",
+            "name": "Digital Systems lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES2212",
+            "name": "Database Systems Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 2
+          }
+        ]
+      },
+      "6": {
+        "label": "Sixth Semester",
+        "courses": [
+          {
+            "code": "SMS3101",
+            "name": "Foundation of Technology Management",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS3201",
+            "name": "Emerging Economic Landscape",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 3
+          },
+          {
+            "code": "CES3101",
+            "name": "Finite Automata and Compiler Design 3 1 0 4 CEO 32xx CS Specialization (S4)",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "program": "B.Tech Computer Science & Financial Technology",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2102",
+            "name": "Mathematics for Finance",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMS2202",
+            "name": "Probability,StochasticProcessandOperations",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMF2101",
+            "name": "Introduction to Banking,Payments and Capital Markets",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMF2221",
+            "name": "Research",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CEF2101",
+            "name": "Programming Paradigm",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMF2222",
+            "name": "Accounting&FinanceforEngineers",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF2104",
+            "name": "Database Management Systems",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF2201",
+            "name": "Introductionto Fintech",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "CEF2111",
+            "name": "Programming Paradigm Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CEF2202",
+            "name": "OperatingSystemsandNetworkTechnologies",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 6,
+            "credits": 2
+          },
+          {
+            "code": "CEF2112",
+            "name": "Database Management Systems Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "SMF2211",
+            "name": "Fintech Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      },
+      "6": {
+        "label": "Sixth Semester",
+        "courses": [
+          {
+            "code": "CEF3101",
+            "name": "Software Application Design",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS3004",
+            "name": "EmergingEconomicLandscape",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3102",
+            "name": "Machine Learning",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3201",
+            "name": "Deeplearning",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3103",
+            "name": "Banking Technology",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3202",
+            "name": "CapitalMarketsTechnology",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3104",
+            "name": "Cyber Security 3 0 0 3 CFP 44XX PE-1 /Minor Specialisation",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEF3111",
+            "name": "Machine Learning Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CEF3211",
+            "name": "DeepLearningLab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CEF3112",
+            "name": "Banking Technology Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 6,
+            "credits": 2
+          },
+          {
+            "code": "CEF3212",
+            "name": "CapitalMarkets Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 6,
+            "credits": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "program": "B.Tech Mathematics and Computing",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMM2101",
+            "name": "Computational Linear Algebra",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMM2201",
+            "name": "Algebraic Structures",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2102",
+            "name": "Probability and Stochastic Process",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2202",
+            "name": "Real Analysis",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2103",
+            "name": "Elementary Number Theory",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2203",
+            "name": "Mathematical Logic and Computability",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2104",
+            "name": "Discrete Mathematics",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM2204",
+            "name": "Vector Analysis and Complex Variables",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEM2101",
+            "name": "Advanced Programming",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CES2204",
+            "name": "Operating Systems",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "CEM2111",
+            "name": "Advanced Programming Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES2211",
+            "name": "Operating Systems Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CES2111",
+            "name": "Data Structures Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "CEM2211",
+            "name": "Database Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      },
+      "6": {
+        "label": "Sixth Semester",
+        "courses": [
+          {
+            "code": "SMS3003",
+            "name": "Foundation of Technology Management",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS3004",
+            "name": "Emerging Economic Landscape",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM3101",
+            "name": "Multivariate Analysis",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 4
+          },
+          {
+            "code": "SMM3201",
+            "name": "Advanced Numerical Methods",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "SMM3102",
+            "name": "Artificial Intelligence",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM3202",
+            "name": "Time Series Analysis",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 4
+          },
+          {
+            "code": "SMM3103",
+            "name": "Algorithms and Computational Complexity 3 0 0 3 SMP 4XXX Program Elective-I/Minor Specialization",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMM3111",
+            "name": "Algorithms and Computational Complexity Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "SMM3211",
+            "name": "Scientific Computing Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "program": "B.Tech Electronics & Communication Engineering",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2107",
+            "name": "Engineering Mathematics - III",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS2208",
+            "name": "Probability and Optimization Methods",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EES2101",
+            "name": "Circuits and Signals",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2201",
+            "name": "Control Systems",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2102",
+            "name": "Analog System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2202",
+            "name": "Digital Signal Processing",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2103",
+            "name": "Digital System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2203",
+            "name": "Microprocessor and Microcontroller",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2104",
+            "name": "Electromagnetic Waves",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEC2201",
+            "name": "Analog and Digital Communication",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2111",
+            "name": "Circuits and Signals Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2211",
+            "name": "Control and Signal Processing Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2112",
+            "name": "Analog System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2212",
+            "name": "Microprocessor and Microcontroller Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2113",
+            "name": "Digital System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEC2211",
+            "name": "Communication System Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "program": "B.Tech Electronics Engineering - VLSI",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2107",
+            "name": "Engineering Mathematics - III",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS2209",
+            "name": "Mathematical Methods for VLSI Engineering",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EES2101",
+            "name": "Circuits and Signals",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2201",
+            "name": "Control Systems",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2102",
+            "name": "Analog System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2202",
+            "name": "Digital Signal Processing",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2103",
+            "name": "Digital System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2203",
+            "name": "Microprocessor and Microcontroller",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2111",
+            "name": "Circuits and Signals Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2211",
+            "name": "Control and Signal Processing Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2112",
+            "name": "Analog System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2212",
+            "name": "Microprocessor and Microcontroller Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2113",
+            "name": "Digital System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEV2211",
+            "name": "Digital VLSI Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      }
+    },
+    "branchGroup": "VLSI Design and Technology"
+  },
+  {
+    "program": "B.Tech Electronics Engineering - Instrumentation",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2107",
+            "name": "Engineering Mathematics - III",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS2208",
+            "name": "Probability and Optimization Methods",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EES2101",
+            "name": "Circuits and Signals",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2201",
+            "name": "Control Systems",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2102",
+            "name": "Analog System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2202",
+            "name": "Digital Signal Processing",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2103",
+            "name": "Digital System Design",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2203",
+            "name": "Microprocessor and Microcontroller",
+            "lecture": 4,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EES2111",
+            "name": "Circuits and Signals Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2211",
+            "name": "Controls and Signal Processing Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2112",
+            "name": "Analog System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2212",
+            "name": "Microprocessor and Microcontroller Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EES2113",
+            "name": "Digital System Design Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI2211",
+            "name": "Sensors Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      },
+      "6": {
+        "label": "Sixth Semester",
+        "courses": [
+          {
+            "code": "SMS3101",
+            "name": "Essentials of Management",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS3202",
+            "name": "Engineering Economics and Financial Management",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3101",
+            "name": "Embedded System Design",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3201",
+            "name": "Data Analytics and Security",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3102",
+            "name": "Data Structures and Algorithms",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3202",
+            "name": "Industrial Automation and Drives",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3103",
+            "name": "Industrial Instrumentation 3 0 0 3 E#P 4XXX PE - 1 / Minor Specialization",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EEI3111",
+            "name": "Embedded Systems Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI3211",
+            "name": "Data Structures Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI3112",
+            "name": "Process Control Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI3212",
+            "name": "Virtual Instrumentation Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI3113",
+            "name": "Industrial Instrumentation Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          },
+          {
+            "code": "EEI3213",
+            "name": "Industrial Automation Lab",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 3,
+            "credits": 1
+          }
+        ]
+      }
+    },
+    "branchGroup": "Instrumentation Engineering"
+  },
+  {
+    "program": "B.Tech Robotics and Artificial Intelligence",
+    "semesters": {
+      "4": {
+        "label": "Fourth Semester",
+        "courses": [
+          {
+            "code": "SMS2107",
+            "name": "Engineering Mathematics - III",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS2208",
+            "name": "Probability and Optimization Methods",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2101",
+            "name": "Analog and digital Electronics",
+            "lecture": 3,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 4
+          },
+          {
+            "code": "EER2201",
+            "name": "Machinelearning",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2102",
+            "name": "Fundamentals of Robotics & AI",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2202",
+            "name": "TheoryofMachines&MachineDesign",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2103",
+            "name": "Electrical Machines & Drives",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2203",
+            "name": "SensorsandActuatorsforRobotics",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2104",
+            "name": "Microcontrollers and its applications",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2204",
+            "name": "KinematicsofRobotics",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2105",
+            "name": "Signals and Systems",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2205",
+            "name": "RobotsafetyandMaintenance",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER2111",
+            "name": "Analog & Digital Electronics Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER2211",
+            "name": "Microcontrollers& itsApplications Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER2112",
+            "name": "Robot Programming Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER2212",
+            "name": "SensorsandActuatorsLaboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER2113",
+            "name": "Signals and Systems Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER2213",
+            "name": "RoboticSimulationLaboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          }
+        ]
+      },
+      "6": {
+        "label": "Sixth Semester",
+        "courses": [
+          {
+            "code": "SMS3001",
+            "name": "Engg Economics & Financial Management",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "SMS3002",
+            "name": "Essentials of Management",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3101",
+            "name": "Data Structures, Files and Algorithms",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3201",
+            "name": "Embedded Systems Design",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3102",
+            "name": "Advances in Robotics and Artificial Intelligence",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3202",
+            "name": "Internet of Robotic Things(RIoT)",
+            "lecture": 2,
+            "tutorial": 1,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3103",
+            "name": "Control Systems 2 1 0 3 ERP 4XXX PE-1/Minor Specialization",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3104",
+            "name": "Hydraulic & Pneumatic Drivesfor Robots 2 1 0 3 ERP 4XXX PE-2/Minor Specialization",
+            "lecture": 3,
+            "tutorial": 0,
+            "practical": 0,
+            "credits": 3
+          },
+          {
+            "code": "EER3111",
+            "name": "Artificial Intelligence Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER3211",
+            "name": "Embedded Systems Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER3112",
+            "name": "Hydraulic & Pneumatic Drives Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER3212",
+            "name": "Robotics and AI case studies with RIoT",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER3113",
+            "name": "Theory of Machines & Mechanism Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          },
+          {
+            "code": "EER3213",
+            "name": "Data Modeling and Visualization Laboratory",
+            "lecture": 0,
+            "tutorial": 0,
+            "practical": 2,
+            "credits": 1
+          }
+        ]
+      }
+    }
+  }
+]
